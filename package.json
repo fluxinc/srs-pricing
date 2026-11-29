@@ -13,10 +13,10 @@
     "check:public:grid": "node scripts/sample-public-display.js --grid --contracts all --table --series --ui"
   },
   "engines": {
-    "node": "20.x"
+    "node": "22.x"
   },
   "dependencies": {
-    "better-sqlite3": "9.4.5",
-    "express": "4.19.2"
+    "better-sqlite3": "13.2.0",
+    "express": "4.22.3"
   }
 }
