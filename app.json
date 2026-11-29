@@ -1,8 +1,3 @@
 {
-  "name": "srs-pricing",
-  "scripts": {
-    "dokku": {
-      "predeploy": "node scripts/clear-state.js"
-    }
-  }
+  "name": "srs-pricing"
 }
